@@ -90,7 +90,7 @@
       <b>Stack:</b> React · Vite · Leaflet.js · Three.js<br><br>
     </td>
     <td width="50%" valign="top">
-      <b><a href="YOUR_PROJECT_LINK_2" target="_blank">🧠 Nalara: AI Learning App</a></b><br><br>
+      <b><a href="https://nalara.web.id/" target="_blank">🧠 Nalara: AI Learning App</a></b><br><br>
       An adaptive learning assistant, evolving from a Kotlin/MVVM Android app into a cross-platform Flutter/Riverpod app with a Node.js backend.<br><br>
       <b>Stack:</b> Flutter · Riverpod · Node.js<br><br>
     </td>
