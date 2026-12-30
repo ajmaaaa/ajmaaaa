@@ -8,10 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://meykyajmariadi.xyz/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://meykyajmariadi.xyz/cv.pdf"><strong>CV (PDF)</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/meyky-ajmariadi-61802233b/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:ajmaaa.dev@gmail.com">Email</a>
+  <a href="https://meykyajmariadi.xyz/"><img src="./assets/portfolio.webp" width="122" alt="Portfolio"></a>
+  <a href="https://meykyajmariadi.xyz/cv.pdf"><img src="./assets/cv.webp" width="112" alt="CV (PDF)"></a>
 </p>
 
 I'm Meyky, a Computer Science student at **Universitas Maritim Raja Ali Haji** in the Riau Islands, Indonesia. I've used the same pathfinding algorithm in two very different places: on a map of Pulau Penyengat and in a coastal city I built with Python.
@@ -36,33 +34,34 @@ I'm Meyky, a Computer Science student at **Universitas Maritim Raja Ali Haji** i
 
 </details>
 
-## On my Linux desktop
+## Automation
 
-- **[Arch + Hyprland](https://github.com/ajmaaaa/hyprland-setup)** · My installer, dotfiles and workspace previews for setting up a new machine.
-- **[Spotube Midnight](https://github.com/ajmaaaa/spotube/tree/midnight)** · My desktop fork of Spotube, with Indonesian charts, local playlists and synced lyrics from LRC files.
-- **[Celestial](https://github.com/ajmaaaa/SilentSDDM/tree/celestial)** · My SilentSDDM fork, with a custom login layout and animated background.
+<p align="center">
+  <img src="./assets/automation.webp" width="100%" alt="My automation tools: Hermes Agent, n8n, Python, OpenClaw and Obsidian">
+</p>
+
+I use [Hermes Agent](https://github.com/NousResearch/hermes-agent) to pick up coding tasks where I left off. I'm experimenting with [n8n](https://n8n.io/) to connect APIs and writing Python scripts for the steps that need custom logic.
 
 ## Tools I use
 
 <p align="center">
   <img src="./assets/web-mobile.webp" width="314" alt="TypeScript, React, Next.js, Node.js, PostgreSQL and Android">
-  <img src="./assets/system-tools.webp" width="314" alt="Flutter, Python, Rust, Docker, Arch Linux and n8n">
+  <img src="./assets/system-tools.webp" width="314" alt="Flutter, Git, Rust, Docker, Arch Linux and Figma">
 </p>
-
-I'm exploring **automation workflows** with n8n and self-hosted AI agents like Hermes. I also built [my portfolio](https://github.com/ajmaaaa/Hi) with Next.js and a 74-frame Canvas portrait you can rotate.
 
 <details>
 <summary>More about my background</summary>
 
-I use Linux for development, Git for version control and Figma for interface prototypes. My coursework and team projects have given me practice with JavaScript, TypeScript, React, Vite and PostgreSQL. I also build mobile apps for my own use.
+I built [my portfolio](https://github.com/ajmaaaa/Hi) with Next.js. The portrait you can rotate on the homepage uses 74 frames drawn on a canvas.
 
-I'm interested in learning to build my own AI agents. Cybersecurity is another interest, though my current focus is automation. For ECCChat, an Android chat project in Kotlin, I implemented elliptic curve cryptography and inspected the network traffic with Wireshark.
+I also build Android apps and study cybersecurity. For ECCChat, a chat app I wrote in Kotlin, I implemented elliptic curve cryptography and inspected the network traffic with Wireshark.
 
 </details>
 
 ---
 
 <p align="center">
-  <em>Sleep to dream, wake up to build it.</em><br>
-  <a href="mailto:ajmaaa.dev@gmail.com">ajmaaa.dev@gmail.com</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/ajmaaa._/">Instagram</a>
+  <a href="https://www.linkedin.com/in/meyky-ajmariadi-61802233b/" title="LinkedIn"><img src="./assets/linkedin.webp" width="54" alt="Meyky Ajmariadi on LinkedIn"></a>
+  <a href="mailto:ajmaaa.dev@gmail.com" title="ajmaaa.dev@gmail.com"><img src="./assets/email.webp" width="54" alt="Email ajmaaa.dev@gmail.com"></a>
+  <a href="https://www.instagram.com/ajmaaa._/" title="Instagram"><img src="./assets/instagram.webp" width="54" alt="Instagram @ajmaaa._"></a>
 </p>
